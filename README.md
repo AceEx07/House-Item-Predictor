@@ -1,5 +1,5 @@
 # House-Item-Predictor
-A user can type a description of a household item, and the model will try to predict what item the user is describing.
+This machine learning project allows a user to type a description of a household item, and the model will try to predict what item the user is describing.
 
 The Jupyter Notebook has all the code needed to both train the models, and to interact with it.
 To run the code:
