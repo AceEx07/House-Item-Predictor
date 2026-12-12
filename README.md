@@ -7,7 +7,7 @@ To run the code:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/<your-username>/House-Item-Predictor.git
+git clone https://github.com/AceEx07/House-Item-Predictor.git
 cd House-Item-Predictor
 ```
 
